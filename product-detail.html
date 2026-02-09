@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>ZEXR Zoom Alphafly 3 | High-Performance Running</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec1313",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221010",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white font-display antialiased">
+    <!-- Sticky Navbar -->
+    <nav class="sticky top-0 z-50 bg-white dark:bg-background-dark border-b border-gray-100 dark:border-white/10">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-12">
+                <a class="text-3xl font-black tracking-tighter text-black dark:text-white" href="index.html">ZEXR</a>
+                <div class="hidden md:flex items-center gap-8 text-sm font-semibold uppercase tracking-wider">
+                    <a class="hover:text-primary transition-colors" href="#">New</a>
+                    <a class="hover:text-primary transition-colors" href="products.html">Men</a>
+                    <a class="hover:text-primary transition-colors" href="#">Women</a>
+                    <a class="hover:text-primary transition-colors" href="#">Racing</a>
+                </div>
+            </div>
+            <div class="flex items-center gap-6">
+                <button class="p-2 hover:bg-gray-100 dark:hover:bg-white/10 rounded-full transition-all">
+                    <span class="material-icons">search</span>
+                </button>
+                <button class="p-2 hover:bg-gray-100 dark:hover:bg-white/10 rounded-full transition-all">
+                    <span class="material-icons">favorite_border</span>
+                </button>
+                <button class="p-2 hover:bg-gray-100 dark:hover:bg-white/10 rounded-full transition-all relative">
+                    <span class="material-icons">shopping_bag</span>
+                    <span class="absolute top-1 right-1 w-2 h-2 bg-primary rounded-full"></span>
+                </button>
+                <button class="md:hidden p-2">
+                    <span class="material-icons">menu</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+    <main class="max-w-7xl mx-auto px-6 py-8">
+        <!-- Breadcrumbs -->
+        <nav class="flex items-center gap-2 text-xs font-medium uppercase tracking-widest text-gray-500 mb-8">
+            <a class="hover:text-primary transition-colors" href="index.html">Home</a>
+            <span class="material-icons text-[10px]">chevron_right</span>
+            <a class="hover:text-primary transition-colors" href="products.html">Men</a>
+            <span class="material-icons text-[10px]">chevron_right</span>
+            <a class="hover:text-primary transition-colors" href="products.html">Running</a>
+            <span class="material-icons text-[10px]">chevron_right</span>
+            <span class="text-black dark:text-white">Zoom Alphafly 3</span>
+        </nav>
+        <div class="flex flex-col lg:flex-row gap-12">
+            <!-- Left Column: Gallery -->
+            <div class="lg:w-2/3">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="aspect-square bg-gray-100 dark:bg-white/5 rounded-xl overflow-hidden group">
+                        <img alt="Alphafly 3 Side Profile"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                            data-alt="Side profile of a sleek red running shoe"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDs933IMlTcfRtE3w9ZIrj3xzYQ8xR-C190IxWEjhSScKi9iY5syCpzDuc1lke48F7qmUjd9zbfQhBCj0xVDqXW6R3Oc2HZtBiovC8pqzB3ErQzJ8VvJ15fiLt0nvMLe3uRXPEebc7Jb0l6rnwRTtyaXlHbfygkmMz9ftmKEKXoe0YLAPhBS2ycVWXl-RccyNkrwoIyzCoLWdouosoUukI0Bj1wooU_CkjFA4x9i7P-OXPL0mJc0gIqfvkKQCqUQcWkA_fbm7EKsp3O" />
+                    </div>
+                    <div class="aspect-square bg-gray-100 dark:bg-white/5 rounded-xl overflow-hidden group">
+                        <img alt="Alphafly 3 Top View"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                            data-alt="Top down view of a high performance sneaker"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCXjEW3e76hOFG69d803dJpM_GyjTha88owBGTkAAHumN5pItdJoQWCA5fM4CQzWIy6o0KS6_9Ocsd3sMw_enD60zgY_A_18Fxmx4YLaJwNdD-9z7Zkwa2fyqgiRHuHMh79wbrwfOVMGLq4ffqLt7YgteFJSXkmtTtXvW-OIvRfTylYbRkaOptatEy_nn_91vcWq-jsxdO4eUuf6oALJuC34V0UVW6eWYbxrJEL1JhVgr1BXkwSFHYQYE1zZwO6UxNWoBZd6Go6Pk14" />
+                    </div>
+                    <div class="aspect-square bg-gray-100 dark:bg-white/5 rounded-xl overflow-hidden group">
+                        <img alt="Alphafly 3 Heel Detail"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                            data-alt="Detailed close up of running shoe heel"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAfSJICW6P5BIpLVb0x2k96ijESFFJNS2T86rKZm7r2zkjaTYlBTdLzvdXN9YV_P7D6DVn-27SUs6pY9ZP0G0_G8W7zS0543qcLO5SsIMAkL0U-Is1gXbVpA2SM5oGr2nCcE7EUCz1aexv0ivncbuSyfuevWM--Jm64m_-q6qMoZX7tmTNecHXhn0LPn65h22LIeqRPXc3-heO5UXs8t2M8AAAQM2xo8gv_7ksjO8ATLyA4f54-JyFLXJywF4gHCSlDPuDoGxH3qiCc" />
+                    </div>
+                    <div class="aspect-square bg-gray-100 dark:bg-white/5 rounded-xl overflow-hidden group">
+                        <img alt="Alphafly 3 Sole Tech"
+                            class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                            data-alt="Bottom sole of a technical running shoe"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCazBw1QLRxhNUyJR8TWZuv0lTOCMt2uU_Pj4yOozHwzl3IUe8AeoiPB0jXU8OCD4y5uveFdPk-yV6vZUsZa91mHCoawUQgVZGEsqiqiJKuJHHumWjv3rl1Ksmsp-uvPGr4pr0c-3WK0oRdDsc_RB_uMNaY-wUp-37-Sruu8P4mwzwkJTXZBoFKMm37hdau_LNsXoVeRNVVQ4ljZUr4zdnBGmCgv8dTdpyRdlQr2Q4n852068ek4zhN6PCIGvR6xWM0dZJ1NIQmJal9" />
+                    </div>
+                </div>
+            </div>
+            <!-- Right Column: Product Info (Sticky) -->
+            <div class="lg:w-1/3">
+                <div class="lg:sticky lg:top-28 space-y-8">
+                    <div>
+                        <span class="text-primary font-bold text-sm uppercase tracking-widest">New Release</span>
+                        <h1 class="text-4xl md:text-5xl font-black uppercase mt-2 leading-tight">ZEXR ZOOM ALPHAFLY 3
+                        </h1>
+                        <p class="text-lg text-gray-500 dark:text-gray-400 mt-1">Men's Road Racing Shoes</p>
+                        <div class="mt-4 text-2xl font-bold">$285.00</div>
+                    </div>
+                    <!-- Size Selector -->
+                    <div>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="font-bold text-sm uppercase">Select Size (US)</span>
+                            <button class="text-sm text-gray-500 underline hover:text-black dark:hover:text-white">Size
+                                Guide</button>
+                        </div>
+                        <div class="grid grid-cols-4 gap-2">
+                            <button
+                                class="py-3 border dark:border-white/10 rounded-full text-sm font-semibold hover:border-black dark:hover:border-white transition-all">7</button>
+                            <button
+                                class="py-3 border dark:border-white/10 rounded-full text-sm font-semibold hover:border-black dark:hover:border-white transition-all">8</button>
+                            <button
+                                class="py-3 border dark:border-white/10 rounded-full text-sm font-semibold hover:border-black dark:hover:border-white transition-all">8.5</button>
+                            <button
+                                class="py-3 border border-primary bg-primary text-white rounded-full text-sm font-semibold">9</button>
+                            <button
+                                class="py-3 border dark:border-white/10 rounded-full text-sm font-semibold hover:border-black dark:hover:border-white transition-all">9.5</button>
+                            <button
+                                class="py-3 border dark:border-white/10 rounded-full text-sm font-semibold hover:border-black dark:hover:border-white transition-all">10</button>
+                            <button
+                                class="py-3 border dark:border-white/10 rounded-full text-sm font-semibold hover:border-black dark:hover:border-white transition-all">10.5</button>
+                            <button
+                                class="py-3 border dark:border-white/10 rounded-full text-sm font-semibold hover:border-black dark:hover:border-white transition-all">11</button>
+                            <button
+                                class="py-3 border dark:border-white/10 rounded-full text-sm font-semibold hover:border-black dark:hover:border-white transition-all">12</button>
+                            <button
+                                class="py-3 border dark:border-white/10 rounded-full text-sm font-semibold opacity-30 cursor-not-allowed line-through">13</button>
+                            <button
+                                class="py-3 border dark:border-white/10 rounded-full text-sm font-semibold hover:border-black dark:hover:border-white transition-all">14</button>
+                        </div>
+                    </div>
+                    <!-- Action Buttons -->
+                    <div class="flex gap-4">
+                        <button
+                            class="flex-1 bg-black dark:bg-white text-white dark:text-black py-5 rounded-full font-bold uppercase tracking-widest hover:bg-gray-800 dark:hover:bg-gray-200 transition-all flex items-center justify-center gap-2">
+                            Add to Bag
+                        </button>
+                        <button
+                            class="w-16 h-16 border-2 border-gray-200 dark:border-white/10 rounded-full flex items-center justify-center hover:border-black dark:hover:border-white transition-all group">
+                            <span
+                                class="material-icons group-hover:scale-110 transition-transform">favorite_border</span>
+                        </button>
+                    </div>
+                    <!-- Accordion Section -->
+                    <div class="border-t border-gray-100 dark:border-white/10 pt-4">
+                        <div class="group border-b border-gray-100 dark:border-white/10 py-6 cursor-pointer">
+                            <div class="flex justify-between items-center">
+                                <span class="font-bold uppercase text-sm tracking-wider">Description</span>
+                                <span class="material-icons">expand_more</span>
+                            </div>
+                            <div
+                                class="mt-4 text-sm text-gray-500 dark:text-gray-400 leading-relaxed overflow-hidden max-h-0 group-hover:max-h-40 transition-all duration-500">
+                                Finely tuned for speed, the Zoom Alphafly 3 features dual Zoom Air units and a
+                                full-length carbon plate to propel you forward. The AtomKnit upper ensures lightweight
+                                breathability for your fastest miles.
+                            </div>
+                        </div>
+                        <div class="group border-b border-gray-100 dark:border-white/10 py-6 cursor-pointer">
+                            <div class="flex justify-between items-center">
+                                <span class="font-bold uppercase text-sm tracking-wider">Delivery &amp; Returns</span>
+                                <span class="material-icons">expand_more</span>
+                            </div>
+                            <div
+                                class="mt-4 text-sm text-gray-500 dark:text-gray-400 leading-relaxed overflow-hidden max-h-0 group-hover:max-h-40 transition-all duration-500">
+                                Standard delivery arrives in 2-4 business days. Returns are free within 30 days of
+                                purchase for ZEXR Members.
+                            </div>
+                        </div>
+                        <div class="group border-b border-gray-100 dark:border-white/10 py-6 cursor-pointer">
+                            <div class="flex justify-between items-center">
+                                <span class="font-bold uppercase text-sm tracking-wider">Reviews (124)</span>
+                                <div class="flex items-center gap-1">
+                                    <div class="flex text-primary">
+                                        <span class="material-icons text-sm">star</span>
+                                        <span class="material-icons text-sm">star</span>
+                                        <span class="material-icons text-sm">star</span>
+                                        <span class="material-icons text-sm">star</span>
+                                        <span class="material-icons text-sm">star_half</span>
+                                    </div>
+                                    <span class="material-icons">expand_more</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Related Products -->
+        <section class="mt-32 pb-20">
+            <h2 class="text-2xl font-black uppercase tracking-tighter mb-8">You Might Also Like</h2>
+            <div class="flex overflow-x-auto gap-6 no-scrollbar pb-8">
+                <!-- Related Card 1 -->
+                <div class="min-w-[300px] group cursor-pointer">
+                    <div class="aspect-square bg-gray-100 dark:bg-white/5 rounded-xl overflow-hidden mb-4 relative">
+                        <img alt="Vaporfly 3"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                            data-alt="Modern orange running shoe"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDydS7ggXzVxKEL1W-pMYFg36saEFZB1fSTYCGtlOrRABvj_v-wO2GmrA02bGt5TPSoihwnxvLEnNn5IgfiS-buVXrc0_KELKep5gcqTVT_C3-eFbqT_5Mal-dKHJFs3bGUEgHGJOo_bRlIZxJOl0r0qUxJi5PwhsRVGkKtbhPnUzbe2sH_gyDAamzKWptjj3IDv8h1oTY99tssyYbchjg1rJHJ68_riZeGL907Aw60iWPVGe6vOQiSOzTn4ebCl-NCbuvNggzsyukt" />
+                        <div class="absolute bottom-4 left-4">
+                            <span
+                                class="bg-white/90 dark:bg-black/90 px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest">Speed</span>
+                        </div>
+                    </div>
+                    <h3 class="font-bold uppercase text-sm">ZEXR Vaporfly 3</h3>
+                    <p class="text-xs text-gray-500 uppercase mt-1">Marathon Racing Shoe</p>
+                    <p class="mt-2 font-bold">$250</p>
+                </div>
+                <!-- Related Card 2 -->
+                <div class="min-w-[300px] group cursor-pointer">
+                    <div class="aspect-square bg-gray-100 dark:bg-white/5 rounded-xl overflow-hidden mb-4 relative">
+                        <img alt="Racing Singlet"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                            data-alt="Athletic red running shirt"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAnrQA8dxoQQVhHyyKoqOTfRvfeReSwgWvip1ezBmXPbnbvFGblAHGZe_eUpF8oyF375kiioTtNfHthrmy5Nlk2gd7bKg-41ar4_ilH8Bu-av5viHx7p2t3Z8QoIIM-t9cYQg_okNhprKIfpCUB0NtNyUvDWvWi9bpPFCyx6KrVxTm_PCYbH2fg-NOUaDT6KNgI3O5HC1IKyivqXG7ZdTlBQKB1T3kzpVSz-c3dW2kehB_4aOtpPhjQV3QKdqjUBLUa87ZN48XmIxw8" />
+                    </div>
+                    <h3 class="font-bold uppercase text-sm">AeroSwift Singlet</h3>
+                    <p class="text-xs text-gray-500 uppercase mt-1">Men's Racing Top</p>
+                    <p class="mt-2 font-bold">$80</p>
+                </div>
+                <!-- Related Card 3 -->
+                <div class="min-w-[300px] group cursor-pointer">
+                    <div class="aspect-square bg-gray-100 dark:bg-white/5 rounded-xl overflow-hidden mb-4 relative">
+                        <img alt="Pegasus Turbo"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                            data-alt="Black and white running sneaker"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAWJ637mATQF4z_gPUJSdfnukjQRvqmBR-3XFiA6CrUo0lifCTJyA2bm7bhMNONj4nDOf6CRYZ11Sf2850sgeAHTR5ec-ygNihydVbiRVzaDLm592tgd9U5nroi4k1bT2e-mLrqzG43GOABPltZ5YpBgA48H-TiE0ucvg1caYNI62aQyfmH38AMAJYr1VjNCDit90SswjupgWxXTdGzTTMwxlO2_RgEXei6QU3kxSUU7CRsQrJjydeDNrDJFdZtCHtJdpCIOUrjguhY" />
+                        <div class="absolute bottom-4 left-4">
+                            <span
+                                class="bg-primary px-3 py-1 rounded-full text-[10px] font-bold text-white uppercase tracking-widest">Daily</span>
+                        </div>
+                    </div>
+                    <h3 class="font-bold uppercase text-sm">Pegasus Turbo Next Nature</h3>
+                    <p class="text-xs text-gray-500 uppercase mt-1">Everyday Trainer</p>
+                    <p class="mt-2 font-bold">$160</p>
+                </div>
+                <!-- Related Card 4 -->
+                <div class="min-w-[300px] group cursor-pointer">
+                    <div class="aspect-square bg-gray-100 dark:bg-white/5 rounded-xl overflow-hidden mb-4 relative">
+                        <img alt="Dragonfly Spikes"
+                            class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
+                            data-alt="Lightweight track spikes shoes"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXXH5Y4nMslRtE50Jd9oSvc_CqDs1GbAZg77twGpH6o1zEYN1LzWB1jPkt8foKAD5bhmYIZUp3E7SNpKUsIr6IYkRnqWApoBR-NpX3n-FZuwYirdGIACe8Yrbxg1SMy4U_no7mTEoWDbw9HZuY5ceUP_uGQERPQ1wpagxiXw8Wlo4lwoZ6NDomjjQMXHMcQV-pB3Zso1VqpIMmoUkHF0XCY5y0ulb5atvohadeap9q478xgSF1VlZzwgg2TGNGnSzEVSMrlsbBAQoL" />
+                    </div>
+                    <h3 class="font-bold uppercase text-sm">ZEXR Dragonfly</h3>
+                    <p class="text-xs text-gray-500 uppercase mt-1">Track &amp; Field Spikes</p>
+                    <p class="mt-2 font-bold">$150</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-black text-white py-20 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-12 mb-20">
+                <div class="col-span-2 lg:col-span-1">
+                    <h4 class="text-2xl font-black mb-6 tracking-tighter">ZEXR</h4>
+                    <p class="text-gray-500 text-sm leading-relaxed max-w-[200px]">Pushing the limits of human
+                        performance through science and design.</p>
+                </div>
+                <div class="space-y-4">
+                    <h5 class="text-xs font-black uppercase tracking-widest text-gray-400">Shop</h5>
+                    <ul class="space-y-2 text-sm">
+                        <li><a class="hover:text-primary transition-colors" href="#">Running</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Racing</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Apparel</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Accessories</a></li>
+                    </ul>
+                </div>
+                <div class="space-y-4">
+                    <h5 class="text-xs font-black uppercase tracking-widest text-gray-400">Support</h5>
+                    <ul class="space-y-2 text-sm">
+                        <li><a class="hover:text-primary transition-colors" href="#">Order Status</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Shipping</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Returns</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="space-y-4">
+                    <h5 class="text-xs font-black uppercase tracking-widest text-gray-400">About</h5>
+                    <ul class="space-y-2 text-sm">
+                        <li><a class="hover:text-primary transition-colors" href="#">Our Story</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Careers</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">Sustainability</a></li>
+                        <li><a class="hover:text-primary transition-colors" href="#">News</a></li>
+                    </ul>
+                </div>
+                <div class="col-span-2 md:col-span-4 lg:col-span-1 space-y-4">
+                    <h5 class="text-xs font-black uppercase tracking-widest text-gray-400">Join the Club</h5>
+                    <div class="flex border-b border-white/20 pb-2">
+                        <input
+                            class="bg-transparent border-none p-0 focus:ring-0 text-sm w-full placeholder:text-gray-600"
+                            placeholder="Email Address" type="email" />
+                        <button
+                            class="material-icons text-white/50 hover:text-white transition-colors">arrow_forward</button>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-white/10 text-[10px] font-bold uppercase tracking-[0.2em] text-gray-600">
+                <p>© 2024 ZEXR INC. ALL RIGHTS RESERVED</p>
+                <div class="flex gap-8 mt-4 md:mt-0">
+                    <a class="hover:text-white transition-colors" href="#">Privacy Policy</a>
+                    <a class="hover:text-white transition-colors" href="#">Terms of Sale</a>
+                    <a class="hover:text-white transition-colors" href="#">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

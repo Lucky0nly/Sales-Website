@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ZEXR | Limitless Sportswear</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#ec1313",
+              "background-light": "#f8f6f6",
+              "background-dark": "#221010",
+            },
+            fontFamily: {
+              "display": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Inter', sans-serif; }
+        .no-scrollbar::-webkit-scrollbar { display: none; }
+        .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-zinc-900 dark:text-zinc-100 font-display transition-colors duration-300">
+<!-- Navigation -->
+<nav class="sticky top-0 z-50 w-full bg-white/90 dark:bg-background-dark/90 backdrop-blur-md border-b border-zinc-200 dark:border-zinc-800">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-16">
+<!-- Logo -->
+<div class="flex-shrink-0 flex items-center">
+<span class="text-2xl font-black tracking-tighter text-black dark:text-white">ZEXR</span>
+</div>
+<!-- Desktop Links -->
+<div class="hidden md:flex space-x-8 items-center">
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">New &amp; Featured</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="products.html">Men</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Women</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Kids</a>
+<a class="text-sm font-semibold text-primary hover:opacity-80 transition-colors" href="#">Sale</a>
+</div>
+<!-- Icons -->
+<div class="flex items-center space-x-5">
+<button class="p-2 hover:bg-zinc-100 dark:hover:bg-zinc-800 rounded-full transition-colors">
+<span class="material-icons text-[22px]">search</span>
+</button>
+<button class="p-2 hover:bg-zinc-100 dark:hover:bg-zinc-800 rounded-full transition-colors">
+<span class="material-icons text-[22px]">favorite_border</span>
+</button>
+<button class="p-2 hover:bg-zinc-100 dark:hover:bg-zinc-800 rounded-full transition-colors relative">
+<span class="material-icons text-[22px]">shopping_bag</span>
+<span class="absolute top-1 right-1 bg-primary text-white text-[10px] w-4 h-4 flex items-center justify-center rounded-full font-bold">0</span>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<!-- Hero Section -->
+<section class="relative h-[80vh] w-full overflow-hidden">
+<div class="absolute inset-0 bg-black/30 z-10"></div>
+<img alt="Hero athlete running" class="absolute inset-0 w-full h-full object-cover" data-alt="Professional athlete running in high-contrast urban environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC_YrvHg3r5cbOYploqnGGPlsdDE3rW7_CFY0ZduSHsGvMyZtikr6aNro5t-vuazg3Y6VGu6gi64PejXHfYVBtTPc641gcZ_8EhnohJXC1cV7y-MX2l0kHf8MSH3HC6S9vkUL8IIjqPuGgPT3iL4R-8vxeWQWh-SNI8H8IOFacIjneg3z-B8QxVBkX7NWruNLlEtMbPr_bhBZzOxHStIPCNgFb5U53Plf5-N6dn_YK096t94g5RJu0pG7afJ0ghYrW5AnmI_xtLEnMi"/>
+<div class="relative z-20 h-full flex flex-col items-center justify-center text-center px-4">
+<h1 class="text-6xl md:text-8xl font-black text-white tracking-tighter mb-4 italic">LIMITLESS.</h1>
+<p class="text-white/90 text-lg md:text-xl font-medium mb-8 max-w-xl">Push past your boundaries with the new Z-Carbon Series.</p>
+<button onclick="window.location.href='products.html'" class="bg-black dark:bg-white text-white dark:text-black px-10 py-4 rounded-full font-bold text-sm tracking-widest hover:scale-105 transition-transform">
+                SHOP NOW
+            </button>
+</div>
+</section>
+<!-- Trending Now - Featured Categories -->
+<section class="max-w-7xl mx-auto px-4 py-20">
+<div class="mb-10 flex justify-between items-end">
+<div>
+<h2 class="text-3xl font-black tracking-tighter">TRENDING NOW</h2>
+<div class="h-1 w-12 bg-primary mt-2"></div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Men -->
+<div class="group relative aspect-[3/4] overflow-hidden rounded-xl cursor-pointer">
+<img alt="Men's collection" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Athletic man in sleek black workout gear" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIj4x_gRv21B8Swyi1-5u-YLI0D704266UkdqORUn4Eey5LTZEgcMH5SOrUsP5dE5vEAyxBar0VigWRMYlKjPMmRmSQj6wQXvnHCOW26x9W8uTLgMGS7H76vZNWPLkFGqzqQcxpg0QYfi5OMITKTaiIvtWDD8-oGvF1cCG1RZOGanY3m_Rc3dBeI911iCeBTWSlNDR7z_At8VVOSmg4BSVsJRy2Cidn3XgFAAWDqDUYCjVxuiQcwauVmI6Vxw-cHPPLDX30g-ddMLN"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-8 left-8">
+<h3 class="text-2xl font-bold text-white mb-2">Men's Collection</h3>
+<button class="text-white text-sm font-semibold underline decoration-primary underline-offset-4">Shop Collection</button>
+</div>
+</div>
+<!-- Women -->
+<div class="group relative aspect-[3/4] overflow-hidden rounded-xl cursor-pointer">
+<img alt="Women's collection" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Woman in high-performance white activewear" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCelhAwgk4-oWDKmOwFvxQekO9RwbuuSPs_Nok6PNssEWWNMcBoBc8vL1cCY95bZ9RVjbHr5fcKNlo5bL8WIf5sh-8T0wPL1HKMibRjSwkzZHQ_KvAunBx7QYgTOlAD4acdOQ7M4gqQ0_5ownQrf2Qnu_qj_C6LaXSi_KrcX7vT_cg0ZaZcFwXF8rNOrp6H_zGj-BVBBKhkz2Ll1uqW5_AC1CRCftXopgO2E7UM6qwmTRhdtzXVLF2qXH3q0NHu4p6OypMLPhqx1D_N"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-8 left-8">
+<h3 class="text-2xl font-bold text-white mb-2">Women's Collection</h3>
+<button class="text-white text-sm font-semibold underline decoration-primary underline-offset-4">Shop Collection</button>
+</div>
+</div>
+<!-- Kids -->
+<div class="group relative aspect-[3/4] overflow-hidden rounded-xl cursor-pointer">
+<img alt="Kids collection" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="Young athlete in vibrant sportswear gear" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8oF3bxLsFLU6cgwObkPX8anIuM4WYb_mtdbJ1-Knf00ZrQqF-rqx_aAsbPh3F90sJfogMyPko57bDMFjZ4Nxs_--j5NCEjTx92xJOHBa0AxliGMh63ViBYVduQuLErf2Szs8T0ZmtQdJckJyDBFgbhPK1YI2u_NpHdginx2ItOFkPAYezTZKPuTlF8bge0_veBYrYRVhbwckjAIer3Lyj0oBT4v7TKwv7nLMfAI3jpYwlYUMb7pNKc1am4DZWNG6CVP6mgrkcUV8S"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+<div class="absolute bottom-8 left-8">
+<h3 class="text-2xl font-bold text-white mb-2">Kids' Essentials</h3>
+<button class="text-white text-sm font-semibold underline decoration-primary underline-offset-4">Shop Collection</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Gear Up - Product Scroller -->
+<section class="bg-white dark:bg-zinc-900/50 py-20 overflow-hidden">
+<div class="max-w-7xl mx-auto px-4 mb-10">
+<div class="flex justify-between items-center">
+<h2 class="text-3xl font-black tracking-tighter">GEAR UP</h2>
+<div class="flex space-x-2">
+<button class="w-10 h-10 border border-zinc-200 dark:border-zinc-700 rounded-full flex items-center justify-center hover:bg-black hover:text-white transition-all">
+<span class="material-icons">chevron_left</span>
+</button>
+<button class="w-10 h-10 border border-zinc-200 dark:border-zinc-700 rounded-full flex items-center justify-center hover:bg-black hover:text-white transition-all">
+<span class="material-icons">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+<div class="max-w-7xl mx-auto px-4 flex gap-6 overflow-x-auto no-scrollbar pb-8">
+<!-- Product 1 -->
+<div class="min-w-[280px] md:min-w-[320px]">
+<div class="bg-background-light dark:bg-zinc-800 aspect-square mb-4 group overflow-hidden rounded-lg">
+<img alt="Product 1" class="w-full h-full object-contain p-8 group-hover:scale-110 transition-transform duration-500" data-alt="Red high-performance running shoes on white background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3MMvf6rnCZ9pPeaVbXIaG-eNtGSJLdjYHLjoODrSkK75lVGEKJQCdpwD5zjXctK66wT5huodlOEdrx5dSgOVPf8udiRasVN7MhyWA2yB8JUD3EHEcw5ZmVYIWzwL4JjhHESoVFuiUyb1L_2ltZ6hKwV-MZ2bzfn9IXcNUM3gZuvBrVvwd2KrDt8lV0cmn2I7GIfsCrVuNmI9n0wR2JGwsXjX22U5KGrpQk4xn9oCCmFgrBYK1usOc5lE1OHOni1IjtCwvwaeDFc4V"/>
+</div>
+<h4 class="font-bold text-lg">Apex Running Shoe v2</h4>
+<p class="text-zinc-500 dark:text-zinc-400 text-sm">Men's High-Performance</p>
+<p class="font-black mt-2">$180.00</p>
+</div>
+<!-- Product 2 -->
+<div class="min-w-[280px] md:min-w-[320px]">
+<div class="bg-background-light dark:bg-zinc-800 aspect-square mb-4 group overflow-hidden rounded-lg">
+<img alt="Product 2" class="w-full h-full object-contain p-8 group-hover:scale-110 transition-transform duration-500" data-alt="Minimalist white breathable training t-shirt" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDoSSvapwIwESdbZNdamROYtl0sX3dPpN250IDEQfK7F_Tpbvy6w2VRqe1A6hpU9-069IoHfug4dlgV54kxz_J_Aa0PqOApWwQpWPX5VlseaxuW3KJC08tlE5IO5hNGjIaYwZ08RqQllbI51OJUu5xFDQB2D6p5Xy6N83WujQ7kX5TNAGItEfydenbs7-VKNqD67s-PPp8IxRIj-PCnZuTvCKSpj9ZHBiZ-hOQ_ukuR6Z3l0ULvbU9nNM1Bn7nG97BF0SBM2iikPsrc"/>
+</div>
+<h4 class="font-bold text-lg">Z-1 Aero Shell</h4>
+<p class="text-zinc-500 dark:text-zinc-400 text-sm">Lightweight Outerwear</p>
+<p class="font-black mt-2">$120.00</p>
+</div>
+<!-- Product 3 -->
+<div class="min-w-[280px] md:min-w-[320px]">
+<div class="bg-background-light dark:bg-zinc-800 aspect-square mb-4 group overflow-hidden rounded-lg">
+<img alt="Product 3" class="w-full h-full object-contain p-8 group-hover:scale-110 transition-transform duration-500" data-alt="Compression shorts in charcoal grey" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBYFfrHbTV5FwnyJLLs2e-oRUdkjZ5hzoezM3dMa8b1009W6Jo6ztXh93t2a1lAoAV6hj9HxRcofSxG_jnNGrxID3yemkYaD0nYtdrvES2LYcKYQODAw--O-R7PZsph-fVYcqnMjNjOxug6zR_wsqGABPmSFIQNTih7L_cKpMKLNsTyoLcgcqMbuUvcPG7fDAQMOIu_mcr76Tb3S0Hngwo-NpmIUJuGERyX2WixfYIMk5nAPqO9q-JOO6OmW6fAr58ZWiGv83ugk8_T"/>
+</div>
+<h4 class="font-bold text-lg">Thermal Base Layer</h4>
+<p class="text-zinc-500 dark:text-zinc-400 text-sm">Women's Compression</p>
+<div class="flex items-center space-x-2 mt-2">
+<p class="font-black text-primary">$65.00</p>
+<p class="text-sm text-zinc-400 line-through">$85.00</p>
+</div>
+</div>
+<!-- Product 4 -->
+<div class="min-w-[280px] md:min-w-[320px]">
+<div class="bg-background-light dark:bg-zinc-800 aspect-square mb-4 group overflow-hidden rounded-lg">
+<img alt="Product 4" class="w-full h-full object-contain p-8 group-hover:scale-110 transition-transform duration-500" data-alt="Premium lifestyle sneakers in white and grey" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKeR89Oe4SeXONo86gV7E8WgF_NlV_7Lu7oKwWq7LtFR01ZjCSuW4yWHZiwrgZD8_lDZ2WyBqNv4of2v9LsFJfZ1QmP7-d7HZ8gewaXDqVYLmetst7VhfdL2o2ihkoOIKHsGEBshXIAJ6A_v7BF9WY3aHDC-4eVzXSCfhHIUQpMTaRBbdAJWsJN-ed0BKJnrmZS_yyTMC75wzdgVNPiA03lM_zeB_MHPuJTsoOC3PzLjWBhhT7kL8Ib2dijqrH1FuJPTDragI317yD"/>
+</div>
+<h4 class="font-bold text-lg">City Strider X</h4>
+<p class="text-zinc-500 dark:text-zinc-400 text-sm">Lifestyle Essentials</p>
+<p class="font-black mt-2">$110.00</p>
+</div>
+</div>
+</section>
+<!-- Newsletter -->
+<section class="max-w-7xl mx-auto px-4 py-32 border-t border-zinc-200 dark:border-zinc-800">
+<div class="text-center max-w-2xl mx-auto">
+<h2 class="text-4xl font-black tracking-tighter mb-4 italic">STAY AHEAD.</h2>
+<p class="text-zinc-600 dark:text-zinc-400 mb-8">Sign up for early access to limited drops and exclusive training content.</p>
+<form class="flex flex-col sm:flex-row gap-4">
+<input class="flex-grow px-6 py-4 rounded bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="Enter your email" type="email"/>
+<button class="bg-black dark:bg-white text-white dark:text-black font-bold px-10 py-4 rounded hover:bg-primary dark:hover:bg-primary dark:hover:text-white transition-colors" type="submit">
+                    JOIN
+                </button>
+</form>
+<p class="text-[10px] text-zinc-400 mt-4 uppercase tracking-widest">By signing up you agree to our Terms of Service</p>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-black text-white py-16">
+<div class="max-w-7xl mx-auto px-4">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+<!-- Brand & Info -->
+<div class="col-span-1">
+<span class="text-3xl font-black tracking-tighter mb-6 block">ZEXR</span>
+<p class="text-zinc-400 text-sm leading-relaxed max-w-xs">
+                        Pushing the limits of human performance through minimal design and innovative textiles.
+                    </p>
+</div>
+<!-- Quick Links -->
+<div>
+<h5 class="font-bold text-sm uppercase tracking-widest mb-6">Explore</h5>
+<ul class="space-y-4 text-sm text-zinc-400">
+<li><a class="hover:text-white transition-colors" href="#">Our Story</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Sustainability</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Stores Near You</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Careers</a></li>
+</ul>
+</div>
+<!-- Help -->
+<div>
+<h5 class="font-bold text-sm uppercase tracking-widest mb-6">Support</h5>
+<ul class="space-y-4 text-sm text-zinc-400">
+<li><a class="hover:text-white transition-colors" href="#">Order Status</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Shipping &amp; Delivery</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Returns &amp; Exchanges</a></li>
+<li><a class="hover:text-white transition-colors" href="#">Contact Us</a></li>
+</ul>
+</div>
+<!-- Social -->
+<div>
+<h5 class="font-bold text-sm uppercase tracking-widest mb-6">Connect</h5>
+<div class="flex space-x-4">
+<a class="w-10 h-10 rounded-full border border-zinc-700 flex items-center justify-center hover:bg-white hover:text-black transition-all" href="#">
+<span class="material-icons text-xl">camera_alt</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-zinc-700 flex items-center justify-center hover:bg-white hover:text-black transition-all" href="#">
+<span class="material-icons text-xl">facebook</span>
+</a>
+<a class="w-10 h-10 rounded-full border border-zinc-700 flex items-center justify-center hover:bg-white hover:text-black transition-all" href="#">
+<span class="material-icons text-xl">alternate_email</span>
+</a>
+</div>
+</div>
+</div>
+<div class="pt-8 border-t border-zinc-800 flex flex-col md:flex-row justify-between items-center text-[11px] text-zinc-500 uppercase tracking-widest gap-4">
+<p>© 2024 ZEXR LIMITED. ALL RIGHTS RESERVED.</p>
+<div class="flex space-x-6">
+<a class="hover:text-white" href="#">Privacy Policy</a>
+<a class="hover:text-white" href="#">Terms of Sale</a>
+<a class="hover:text-white" href="#">Cookies Settings</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>

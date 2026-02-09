@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>ZEXR | Men's Running</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ec1313",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221010",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .product-card:hover .product-image {
+            transform: scale(1.05);
+        }
+
+        .product-image {
+            transition: transform 0.3s ease-in-out;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display">
+    <!-- Sticky Navbar -->
+    <header
+        class="sticky top-0 z-50 bg-white/95 dark:bg-background-dark/95 backdrop-blur-sm border-b border-slate-200 dark:border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-black tracking-tighter text-black dark:text-white">ZEXR</span>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a class="text-sm font-semibold hover:text-primary transition-colors" href="#">New &amp;
+                        Featured</a>
+                    <a class="text-sm font-semibold text-primary" href="products.html">Men</a>
+                    <a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Women</a>
+                    <a class="text-sm font-semibold hover:text-primary transition-colors" href="#">Kids</a>
+                    <a class="text-sm font-semibold text-primary hover:opacity-80 transition-opacity" href="#">Sale</a>
+                </nav>
+                <div class="flex items-center space-x-5">
+                    <button class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors">
+                        <span class="material-icons text-[22px]">search</span>
+                    </button>
+                    <button class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors">
+                        <span class="material-icons text-[22px]">favorite_border</span>
+                    </button>
+                    <button
+                        class="p-2 hover:bg-slate-100 dark:hover:bg-slate-800 rounded-full transition-colors relative">
+                        <span class="material-icons text-[22px]">shopping_bag</span>
+                        <span
+                            class="absolute top-1 right-1 bg-primary text-white text-[10px] font-bold px-1 rounded-full">3</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-24">
+        <!-- Breadcrumbs -->
+        <nav class="flex mb-8 text-xs font-medium uppercase tracking-widest text-slate-500 dark:text-slate-400">
+            <a class="hover:text-primary" href="index.html">Home</a>
+            <span class="mx-2">/</span>
+            <a class="hover:text-primary" href="#">Men</a>
+            <span class="mx-2">/</span>
+            <span class="text-black dark:text-white">Running</span>
+        </nav>
+        <!-- Title Section -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+            <h1 class="text-5xl md:text-6xl font-black tracking-tighter uppercase leading-none">
+                Men's<br />Running
+            </h1>
+            <div class="flex items-center space-x-4">
+                <span class="text-sm font-medium text-slate-500">128 Results</span>
+                <div class="relative group">
+                    <button
+                        class="flex items-center space-x-2 border-b-2 border-black dark:border-white pb-1 font-bold text-sm">
+                        <span>SORT BY</span>
+                        <span class="material-icons text-sm">expand_more</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div class="flex flex-col lg:flex-row gap-12">
+            <!-- Sidebar Filters -->
+            <aside
+                class="w-full lg:w-64 flex-shrink-0 space-y-8 sticky top-24 self-start max-h-[calc(100vh-120px)] overflow-y-auto pr-4 scrollbar-hide">
+                <div class="border-b border-slate-200 dark:border-slate-800 pb-6">
+                    <button class="flex justify-between items-center w-full group">
+                        <span class="font-bold text-sm tracking-widest uppercase">Category</span>
+                        <span class="material-icons text-sm">remove</span>
+                    </button>
+                    <div class="mt-4 space-y-3">
+                        <label class="flex items-center space-x-3 cursor-pointer group">
+                            <input class="rounded border-slate-300 text-primary focus:ring-primary h-4 w-4"
+                                type="checkbox" />
+                            <span class="text-sm group-hover:text-primary transition-colors">Running Shoes</span>
+                        </label>
+                        <label class="flex items-center space-x-3 cursor-pointer group">
+                            <input class="rounded border-slate-300 text-primary focus:ring-primary h-4 w-4"
+                                type="checkbox" />
+                            <span class="text-sm group-hover:text-primary transition-colors">Performance Tops</span>
+                        </label>
+                        <label class="flex items-center space-x-3 cursor-pointer group">
+                            <input class="rounded border-slate-300 text-primary focus:ring-primary h-4 w-4"
+                                type="checkbox" />
+                            <span class="text-sm group-hover:text-primary transition-colors">Shorts &amp; Tights</span>
+                        </label>
+                        <label class="flex items-center space-x-3 cursor-pointer group">
+                            <input class="rounded border-slate-300 text-primary focus:ring-primary h-4 w-4"
+                                type="checkbox" />
+                            <span class="text-sm group-hover:text-primary transition-colors">Accessories</span>
+                        </label>
+                    </div>
+                </div>
+                <div class="border-b border-slate-200 dark:border-slate-800 pb-6">
+                    <button class="flex justify-between items-center w-full group">
+                        <span class="font-bold text-sm tracking-widest uppercase">Size (US)</span>
+                        <span class="material-icons text-sm">add</span>
+                    </button>
+                    <div class="mt-4 grid grid-cols-3 gap-2">
+                        <button
+                            class="border border-slate-200 dark:border-slate-800 py-2 text-xs font-bold hover:border-primary transition-colors">7</button>
+                        <button
+                            class="border border-slate-200 dark:border-slate-800 py-2 text-xs font-bold hover:border-primary transition-colors">8</button>
+                        <button
+                            class="border border-slate-200 dark:border-slate-800 py-2 text-xs font-bold hover:border-primary transition-colors">9</button>
+                        <button class="border border-primary bg-primary text-white py-2 text-xs font-bold">10</button>
+                        <button
+                            class="border border-slate-200 dark:border-slate-800 py-2 text-xs font-bold hover:border-primary transition-colors">11</button>
+                        <button
+                            class="border border-slate-200 dark:border-slate-800 py-2 text-xs font-bold hover:border-primary transition-colors">12</button>
+                    </div>
+                </div>
+                <div class="border-b border-slate-200 dark:border-slate-800 pb-6">
+                    <button class="flex justify-between items-center w-full group">
+                        <span class="font-bold text-sm tracking-widest uppercase">Color</span>
+                        <span class="material-icons text-sm">add</span>
+                    </button>
+                    <div class="mt-4 flex flex-wrap gap-3">
+                        <button
+                            class="w-8 h-8 rounded-full bg-black border border-slate-200 ring-2 ring-offset-2 ring-transparent hover:ring-primary transition-all"></button>
+                        <button
+                            class="w-8 h-8 rounded-full bg-white border border-slate-200 ring-2 ring-offset-2 ring-transparent hover:ring-primary transition-all"></button>
+                        <button
+                            class="w-8 h-8 rounded-full bg-primary border border-slate-200 ring-2 ring-offset-2 ring-transparent hover:ring-primary transition-all"></button>
+                        <button
+                            class="w-8 h-8 rounded-full bg-blue-600 border border-slate-200 ring-2 ring-offset-2 ring-transparent hover:ring-primary transition-all"></button>
+                        <button
+                            class="w-8 h-8 rounded-full bg-slate-400 border border-slate-200 ring-2 ring-offset-2 ring-transparent hover:ring-primary transition-all"></button>
+                    </div>
+                </div>
+                <div class="pb-6">
+                    <button class="flex justify-between items-center w-full group">
+                        <span class="font-bold text-sm tracking-widest uppercase">Price</span>
+                        <span class="material-icons text-sm">add</span>
+                    </button>
+                    <div class="mt-4 space-y-3">
+                        <label class="flex items-center space-x-3 cursor-pointer group">
+                            <input class="rounded-full border-slate-300 text-primary focus:ring-primary h-4 w-4"
+                                name="price" type="radio" />
+                            <span class="text-sm group-hover:text-primary transition-colors">Under $50</span>
+                        </label>
+                        <label class="flex items-center space-x-3 cursor-pointer group">
+                            <input class="rounded-full border-slate-300 text-primary focus:ring-primary h-4 w-4"
+                                name="price" type="radio" />
+                            <span class="text-sm group-hover:text-primary transition-colors">$50 - $100</span>
+                        </label>
+                        <label class="flex items-center space-x-3 cursor-pointer group">
+                            <input class="rounded-full border-slate-300 text-primary focus:ring-primary h-4 w-4"
+                                name="price" type="radio" />
+                            <span class="text-sm group-hover:text-primary transition-colors">Over $100</span>
+                        </label>
+                    </div>
+                </div>
+            </aside>
+            <!-- Product Grid -->
+            <div class="flex-1">
+                <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-x-8 gap-y-12">
+                    <!-- Product Card 1 -->
+                    <div class="product-card group cursor-pointer" onclick="window.location.href='product-detail.html'">
+                        <div class="relative aspect-[4/5] overflow-hidden bg-slate-100 dark:bg-slate-900 rounded-lg">
+                            <img alt="Running Shoe" class="product-image w-full h-full object-cover"
+                                data-alt="Professional red performance running shoes side view"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFUBBKxqsD8BoylETlqrWukgBp98i6KVmngPruBE60i61NjEmxfwrf3pl_RWvFh24GOKobF95zQ1m2fSFwV5HZlYIMAezgVtO1XKx5Oik5Sab6qaKS6QMsl2lxjOHEL4_giQc7Pf4TE1NP4PG1GR3bYrt7ReTrpFOsvrjIATihDqJBUiQ6rQPX1eyC4AdeddVSGmJzEBUPsAS1o07JOFFoHyThk6JJzhjTqYcrWc1RXx62dNQWuhXdsR4_YULxyU5p7cipZrnUHLtz" />
+                            <div
+                                class="absolute top-4 left-4 bg-primary text-white text-[10px] font-bold px-2 py-1 tracking-widest uppercase rounded">
+                                Sale</div>
+                            <button
+                                class="absolute bottom-4 right-4 bg-white dark:bg-black p-3 rounded-full opacity-0 group-hover:opacity-100 transition-opacity shadow-lg">
+                                <span class="material-icons">shopping_bag</span>
+                            </button>
+                        </div>
+                        <div class="mt-5 space-y-1">
+                            <h3 class="font-bold text-base uppercase tracking-tight">Apex Velocity G2</h3>
+                            <p class="text-sm text-slate-500 dark:text-slate-400">Road Running Shoe</p>
+                            <div class="flex items-center space-x-2">
+                                <p class="font-bold text-primary">$129.99</p>
+                                <p class="text-xs text-slate-400 line-through">$180.00</p>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Product Card 2 -->
+                    <div class="product-card group cursor-pointer">
+                        <div class="relative aspect-[4/5] overflow-hidden bg-slate-100 dark:bg-slate-900 rounded-lg">
+                            <img alt="Running Shorts" class="product-image w-full h-full object-cover"
+                                data-alt="Minimalist black athletic shorts on a model"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDGjtIMhxxgmFLKV-2duewZTEKQzW6wkBepQppc-PqucRcUZeqxXsPB7WLrHlZKwg7Yd_H3h1R_lZlVDJIK2D2uW6aij9vWwyzPlmuvo9vBRkLG1FRBCRPmZeioWywkQk7csX-R6TRYAKkMPtHpGUXRp4EznQIfB8fqFfgKXD1ww5N-oedq6a8l5DtxMOLxqAOvobmkNrvyCBf2I1yZAKEFNlDLUHknlph73282Bj6bmnaYXwG0TvA28RktFXWi2u77xT5CauJar2wQ" />
+                            <button
+                                class="absolute bottom-4 right-4 bg-white dark:bg-black p-3 rounded-full opacity-0 group-hover:opacity-100 transition-opacity shadow-lg">
+                                <span class="material-icons">shopping_bag</span>
+                            </button>
+                        </div>
+                        <div class="mt-5 space-y-1">
+                            <h3 class="font-bold text-base uppercase tracking-tight">Pro-Dry 5" Shorts</h3>
+                            <p class="text-sm text-slate-500 dark:text-slate-400">2 Colors</p>
+                            <p class="font-bold">$45.00</p>
+                        </div>
+                    </div>
+                    <!-- Product Card 3 -->
+                    <div class="product-card group cursor-pointer">
+                        <div class="relative aspect-[4/5] overflow-hidden bg-slate-100 dark:bg-slate-900 rounded-lg">
+                            <img alt="Grey Running Shoe" class="product-image w-full h-full object-cover"
+                                data-alt="Modern grey mesh running sneaker profile"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAy59gGYmVGiyUTM_9_5mNjSHTknf3bYLkd208cayvaeqTEuNEu1k0TuSlkOX6EgXfgCZ27RIk3v9d1Pj9NhoPdw1oXZaKfjPajvh2ebo3Z38oi6YLtzCU53ta0nd29C6tBd7U9aDP1Yn39GDX6RQjCk8RqSbVXFdW0R0AD5YguSkEPeVaQp1q5-kmHOfMlq8KAOOOcKeWmZvYsA6mBtlkvVpvGvINihTw26pyw_efX3qGsKw4MAMSKPy8QfUyxCwL4uPREJ97kizhf" />
+                            <button
+                                class="absolute bottom-4 right-4 bg-white dark:bg-black p-3 rounded-full opacity-0 group-hover:opacity-100 transition-opacity shadow-lg">
+                                <span class="material-icons">shopping_bag</span>
+                            </button>
+                        </div>
+                        <div class="mt-5 space-y-1">
+                            <h3 class="font-bold text-base uppercase tracking-tight">Stratus Elite Fly</h3>
+                            <p class="text-sm text-slate-500 dark:text-slate-400">Long Distance Runner</p>
+                            <p class="font-bold">$160.00</p>
+                        </div>
+                    </div>
+                    <!-- Product Card 4 -->
+                    <div class="product-card group cursor-pointer">
+                        <div class="relative aspect-[4/5] overflow-hidden bg-slate-100 dark:bg-slate-900 rounded-lg">
+                            <img alt="Performance Tee" class="product-image w-full h-full object-cover"
+                                data-alt="Tech fabric running t-shirt hanging up"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJ8l2JYjrQECTQZN2cHVqLAmXsEt8c_WiZ12-JuwbOV7dyk0nfJ1sLkLTp1TeRS2HQ8CikIFGD_GrpwD5UmR2Jzl6cZr_WxJKBAz-aZSIaJcn5YHBADRCpBUVZWVhrKWUTFQmgqUgImZ_mSNDSavMRZ3TLpnu2Ao-xSrLgb1b1b6Mve1Q7pS5_Mand8o5ioC6r5_dt91fkSGElw-cqyGDWdOk_hl7_PEQjIT8AN5R08U0qRSGoncr8sW4qhQll_lpgoC1xGwTTM7TF" />
+                            <button
+                                class="absolute bottom-4 right-4 bg-white dark:bg-black p-3 rounded-full opacity-0 group-hover:opacity-100 transition-opacity shadow-lg">
+                                <span class="material-icons">shopping_bag</span>
+                            </button>
+                        </div>
+                        <div class="mt-5 space-y-1">
+                            <h3 class="font-bold text-base uppercase tracking-tight">Aero-Cool Tech Tee</h3>
+                            <p class="text-sm text-slate-500 dark:text-slate-400">Moisture Wicking</p>
+                            <p class="font-bold">$38.00</p>
+                        </div>
+                    </div>
+                    <!-- Product Card 5 -->
+                    <div class="product-card group cursor-pointer">
+                        <div class="relative aspect-[4/5] overflow-hidden bg-slate-100 dark:bg-slate-900 rounded-lg">
+                            <img alt="Electric Blue Shoes" class="product-image w-full h-full object-cover"
+                                data-alt="Vibrant electric blue running sneakers isolated"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuIi6R8TCprcoQeKq9ucDjnjTYjkMUQlGVQb6AAt_OLkjAyjY86ChXoYXKiqp9KLp_VyZg0-IrSPiAu8JYVZ2GZsh8tUenrbCePkgel9q_Y7YznqDRLzVJr32aT1D8eYPk3Y87XujAGBys2qvPm-8ZReFYbvZ-wsKTSL_jVwVX1CZubUiLkV-LJfmz0hDH6qhY-JaD0Wfm8bVzgz-l1W7OSYCY3zV6JkvvUR-3WmHh1jcwC6ToY1XvK-Ik-S5m1TJfto3LJQbFfYm5" />
+                            <div
+                                class="absolute top-4 left-4 bg-black text-white text-[10px] font-bold px-2 py-1 tracking-widest uppercase rounded">
+                                New</div>
+                            <button
+                                class="absolute bottom-4 right-4 bg-white dark:bg-black p-3 rounded-full opacity-0 group-hover:opacity-100 transition-opacity shadow-lg">
+                                <span class="material-icons">shopping_bag</span>
+                            </button>
+                        </div>
+                        <div class="mt-5 space-y-1">
+                            <h3 class="font-bold text-base uppercase tracking-tight">Volt Speed 400</h3>
+                            <p class="text-sm text-slate-500 dark:text-slate-400">Men's Lightweight</p>
+                            <p class="font-bold">$115.00</p>
+                        </div>
+                    </div>
+                    <!-- Product Card 6 -->
+                    <div class="product-card group cursor-pointer">
+                        <div class="relative aspect-[4/5] overflow-hidden bg-slate-100 dark:bg-slate-900 rounded-lg">
+                            <img alt="Windbreaker" class="product-image w-full h-full object-cover"
+                                data-alt="Men wearing lightweight athletic windbreaker jacket"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCDcuY1EIoG-SHWOm5XGUa0N2pg-fuL0UxipElBENi4Q4D3RnME9Eg7HH1N5WblH6jG0y9bcTe3mu5qCo7ISiVYUO9ImPQi9HY2sQLxQK2gktlRnF5WoTmJG4VloP784DCUiv4Sju1sR9ZDZ8OTP-mYgOyRGfx9EUA-mqd-EXij6IjPVsvSFpV5N2A1a2fL8aGGk7fF_ECDI2j9VUsCdDTKYoYwSISFTdFL7AFFHsIBLangl-l6JvIUu-I8XQGGuc_lVgg47wSZmnR" />
+                            <button
+                                class="absolute bottom-4 right-4 bg-white dark:bg-black p-3 rounded-full opacity-0 group-hover:opacity-100 transition-opacity shadow-lg">
+                                <span class="material-icons">shopping_bag</span>
+                            </button>
+                        </div>
+                        <div class="mt-5 space-y-1">
+                            <h3 class="font-bold text-base uppercase tracking-tight">Storm-Shield Parka</h3>
+                            <p class="text-sm text-slate-500 dark:text-slate-400">All-Weather</p>
+                            <p class="font-bold">$195.00</p>
+                        </div>
+                    </div>
+                    <!-- Product Card 7 -->
+                    <div class="product-card group cursor-pointer">
+                        <div class="relative aspect-[4/5] overflow-hidden bg-slate-100 dark:bg-slate-900 rounded-lg">
+                            <img alt="Apparel Stack" class="product-image w-full h-full object-cover"
+                                data-alt="Folded stack of premium athletic clothes"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCjUGS8au1NPpYNiTkijnsHdea1U8EnEiCP86DBIludl4F1Oyp523ou3cVip-x2Wa1IK3sgjWdSYam8XFwTyaC4PsiIn8wtkZ6X6NXRZ28MzeCI4pdBf_Lziyco6oRStl7d98i3KNbJDvOe4SNxQAr0gd9sarQy8ZgsD4TjOKn8mcr8Ryp0If6A8Ce1-zc_BN1HAYvAFWu2Awj1A3nW8-nv-J8UlZyve3OnREqqQ2ugaqvkzg0cVm0ZUEAYqVVh3srsRhMfv440H8IM" />
+                            <button
+                                class="absolute bottom-4 right-4 bg-white dark:bg-black p-3 rounded-full opacity-0 group-hover:opacity-100 transition-opacity shadow-lg">
+                                <span class="material-icons">shopping_bag</span>
+                            </button>
+                        </div>
+                        <div class="mt-5 space-y-1">
+                            <h3 class="font-bold text-base uppercase tracking-tight">Core Baselayer Set</h3>
+                            <p class="text-sm text-slate-500 dark:text-slate-400">Compression Fit</p>
+                            <p class="font-bold">$89.00</p>
+                        </div>
+                    </div>
+                    <!-- Product Card 8 -->
+                    <div class="product-card group cursor-pointer">
+                        <div class="relative aspect-[4/5] overflow-hidden bg-slate-100 dark:bg-slate-900 rounded-lg">
+                            <img alt="Running Socks" class="product-image w-full h-full object-cover"
+                                data-alt="Technical compression running socks pair"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIRL8kTJKXhlwRxmnSXAWAnYzl7E1g9H5Xc8tOKtsdhSZVf_DRREb8cUxZJvJGBgow8Xg-nrP0s-3bmAretBF7fKTDq08kaioq46qU66FQKf-OwJIpRWvE24MniH-E5cQlth2HWnCTsK4YPsMfYFQpN_7yOQOS5GjfBi7bnZDEFPLR9C1AaE7Jv_lwsjkqvj2NtQKYQV8BBOGRiYIptVmuG6ppDj9h8WJu46t0vE68OoVU-OOTo5zAyFNnMONAoGpKTDtHBCVjPXR1" />
+                            <button
+                                class="absolute bottom-4 right-4 bg-white dark:bg-black p-3 rounded-full opacity-0 group-hover:opacity-100 transition-opacity shadow-lg">
+                                <span class="material-icons">shopping_bag</span>
+                            </button>
+                        </div>
+                        <div class="mt-5 space-y-1">
+                            <h3 class="font-bold text-base uppercase tracking-tight">Elite Grip Socks</h3>
+                            <p class="text-sm text-slate-500 dark:text-slate-400">Anti-Blister Tech</p>
+                            <p class="font-bold">$18.00</p>
+                        </div>
+                    </div>
+                    <!-- Product Card 9 -->
+                    <div class="product-card group cursor-pointer">
+                        <div class="relative aspect-[4/5] overflow-hidden bg-slate-100 dark:bg-slate-900 rounded-lg">
+                            <img alt="White Sneakers" class="product-image w-full h-full object-cover"
+                                data-alt="Pure white minimalist leather running shoes"
+                                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAe5CnvtTYz-nSf4-EtjoxdAmxLc_Pz3CWLrAWyBsaNfvzCmDMyByk83QslJ-CZ_8PD0VsaJOgMPI97Pa9AkW4MQAhB4OaqEaIH-EdIVS5DAGkfqvWYHffHPsAvl7yIOGSESEHlc0TzkBGK5LZZc7-3eEMh_eqbttycc_Y9i6nSasAYLKuzPRaP6Na8JRgSBi3NWWTHIHSa0PEcy5LxABOaDP3zvMB79oZOHIz1wpfbwiLtceSnGRNzLNRYPuts7YrT4sCLMn813nBI" />
+                            <div
+                                class="absolute top-4 left-4 bg-primary text-white text-[10px] font-bold px-2 py-1 tracking-widest uppercase rounded">
+                                Sale</div>
+                            <button
+                                class="absolute bottom-4 right-4 bg-white dark:bg-black p-3 rounded-full opacity-0 group-hover:opacity-100 transition-opacity shadow-lg">
+                                <span class="material-icons">shopping_bag</span>
+                            </button>
+                        </div>
+                        <div class="mt-5 space-y-1">
+                            <h3 class="font-bold text-base uppercase tracking-tight">Ghost Runner White</h3>
+                            <p class="text-sm text-slate-500 dark:text-slate-400">Men's Lifestyle / Run</p>
+                            <div class="flex items-center space-x-2">
+                                <p class="font-bold text-primary">$110.00</p>
+                                <p class="text-xs text-slate-400 line-through">$150.00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Pagination -->
+                <div class="mt-20 flex flex-col items-center">
+                    <button
+                        class="bg-black dark:bg-white text-white dark:text-black px-12 py-4 font-black tracking-widest uppercase text-sm hover:bg-primary dark:hover:bg-primary dark:hover:text-white transition-colors rounded-lg shadow-xl">
+                        Show More
+                    </button>
+                    <p class="mt-4 text-xs font-medium text-slate-400 uppercase tracking-widest">Showing 9 of 128
+                        products</p>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-black text-white pt-20 pb-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-12 border-b border-slate-800 pb-20">
+                <div class="col-span-2 lg:col-span-1">
+                    <span class="text-3xl font-black tracking-tighter">ZEXR</span>
+                    <p class="mt-6 text-slate-400 text-sm leading-relaxed">
+                        Pushing the limits of performance since 2024. Engineering the world's most responsive running
+                        gear.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-black text-xs uppercase tracking-widest mb-6">Support</h4>
+                    <ul class="space-y-4 text-sm text-slate-400 font-medium">
+                        <li><a class="hover:text-white transition-colors" href="#">Order Status</a></li>
+                        <li><a class="hover:text-white transition-colors" href="#">Shipping &amp; Delivery</a></li>
+                        <li><a class="hover:text-white transition-colors" href="#">Returns</a></li>
+                        <li><a class="hover:text-white transition-colors" href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-black text-xs uppercase tracking-widest mb-6">About</h4>
+                    <ul class="space-y-4 text-sm text-slate-400 font-medium">
+                        <li><a class="hover:text-white transition-colors" href="#">News</a></li>
+                        <li><a class="hover:text-white transition-colors" href="#">Careers</a></li>
+                        <li><a class="hover:text-white transition-colors" href="#">Investors</a></li>
+                        <li><a class="hover:text-white transition-colors" href="#">Sustainability</a></li>
+                    </ul>
+                </div>
+                <div class="col-span-2 lg:col-span-2">
+                    <h4 class="font-black text-xs uppercase tracking-widest mb-6">Join the Movement</h4>
+                    <p class="text-slate-400 text-sm mb-4">Subscribe to receive early access to product drops.</p>
+                    <div class="flex">
+                        <input
+                            class="bg-slate-900 border-none px-4 py-3 text-sm focus:ring-1 focus:ring-primary w-full rounded-l-lg"
+                            placeholder="Email Address" type="email" />
+                        <button
+                            class="bg-white text-black font-black uppercase text-[10px] tracking-widest px-6 rounded-r-lg hover:bg-primary hover:text-white transition-colors">Join</button>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="mt-12 flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0 text-[10px] font-bold uppercase tracking-widest text-slate-500">
+                <div class="flex space-x-8">
+                    <span>© 2024 ZEXR Inc. All Rights Reserved</span>
+                </div>
+                <div class="flex space-x-8">
+                    <a class="hover:text-white transition-colors" href="#">Guides</a>
+                    <a class="hover:text-white transition-colors" href="#">Terms of Sale</a>
+                    <a class="hover:text-white transition-colors" href="#">Terms of Use</a>
+                    <a class="hover:text-white transition-colors" href="#">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
